@@ -61,14 +61,14 @@ export default function HeroSection() {
               href="#projects"
               className="flex items-center gap-2 bg-lime-400 hover:bg-lime-300 text-black font-medium px-6 py-3 rounded-lg transition-colors"
             >
-              View My Work
+              Explore Case Studies
               <ArrowRight className="w-4 h-4" />
             </a>
             <a
               href="#contact"
               className="flex items-center gap-2 border border-gray-700 hover:border-gray-500 text-white font-medium px-6 py-3 rounded-lg transition-colors"
             >
-              Let's Talk
+              Let's Discuss Your Project
               <ArrowUpRight className="w-4 h-4" />
             </a>
           </motion.div>
