@@ -27,7 +27,7 @@ const projects = [
   },
   {
     title: 'Learning Platform',
-    url: 'https://learning-platform-blue-five.vercel.app/',
+    url: 'https://learning-platform-delta-cyan.vercel.app/',
     hook: 'Empowering instructors to monetize knowledge and students to earn verified certificates.',
     challenge: 'Traditional LMS solutions lacked smooth Stripe checkout flows, automated quiz evaluations, and instant completion certificate generation for students.',
     solution: 'Engineered a scalable e-learning platform allowing instructors to easily publish courses. Integrated Stripe for frictionless course purchasing, custom quizzes for progress evaluation, and automated certificate generation upon course completion.',
