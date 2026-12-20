@@ -1,59 +1,80 @@
-'use client'
+'use client';
 import React from 'react';
-import { ArrowRight, Mail } from 'lucide-react';
+import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react';
 import Reveal from '../Reveal';
+import { trackEvent } from '@/lib/analytics';
 
 export default function CtaSection() {
+  const whatsappLink = `https://wa.me/8801625230811?text=${encodeURIComponent(
+    "Hi Arman, I'm a coach and I'd love to book a free strategy call for my website."
+  )}`;
+
   return (
-    <section id="contact" className="relative scroll-mt-20 overflow-hidden">
+    <section id="contact" className="relative scroll-mt-24 overflow-hidden px-5 py-24 sm:px-8 sm:py-28">
       <div
-        className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_60%_60%_at_50%_100%,black,transparent)]"
+        className="pointer-events-none absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_65%_65%_at_50%_50%,black,transparent)]"
         aria-hidden="true"
       />
       <div
-        className="absolute -bottom-32 left-1/2 h-72 w-[36rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-[22rem] w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/14 blur-[120px]"
         aria-hidden="true"
       />
-      <div className="relative mx-auto max-w-3xl px-5 py-24 text-center sm:px-8 sm:py-32">
-        <Reveal>
-          <p className="font-mono text-xs font-medium uppercase tracking-[0.25em] text-primary">Let's Connect</p>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            Ready to upgrade your web presence?
-            <span className="mt-2 block text-primary">Let&apos;s build something great together.</span>
+
+      <Reveal className="relative mx-auto max-w-4xl">
+        <div className="glass-panel rounded-[2rem] border border-primary/25 px-6 py-14 text-center shadow-2xl sm:px-12 sm:py-20">
+          <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 font-mono text-xs font-medium text-primary">
+            <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+            Now booking coaching projects
+          </span>
+
+          <h2 className="mt-6 font-display text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
+            Ready to turn your website into a{' '}
+            <span className="text-gradient-primary">24/7 client-booking system?</span>
           </h2>
-        </Reveal>
 
-        <Reveal delay={0.1}>
-          <p className="mx-auto mt-6 max-w-xl leading-relaxed text-muted-foreground">
-            Share your project goals or business idea — even if it&apos;s just in the early stages. You&apos;ll get a free consultation, an actionable build roadmap, and a response within 24 hours.
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+            Tell me about your coaching niche, program, or online academy — even if you&apos;re just
+            getting started. You&apos;ll get a free 20-minute strategy chat, honest recommendations,
+            and a reply within 24 hours.
           </p>
-        </Reveal>
 
-        <Reveal delay={0.18}>
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
             <a
-              href="mailto:arman.arfat24@gmail.com?subject=Project%20Inquiry%20-%20Web%20Development"
-              className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-7 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-px active:scale-[0.98]"
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent('whatsapp_click', {
+                  location: 'cta_section',
+                  label: 'CTA WhatsApp Button',
+                })
+              }
+              className="inline-flex h-12 items-center gap-2 rounded-xl bg-primary px-7 text-sm font-semibold text-primary-foreground shadow-[0_12px_32px_-10px_oklch(0.87_0.21_128_/_0.65)] transition-all hover:-translate-y-0.5 hover:brightness-105"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              Chat on WhatsApp
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href="mailto:arman.arfat24@gmail.com?subject=Coaching%20Website%20Inquiry"
+              onClick={() =>
+                trackEvent('email_click', {
+                  location: 'cta_section',
+                  label: 'CTA Email Button',
+                })
+              }
+              className="inline-flex h-12 items-center gap-2 rounded-xl border border-border bg-background/70 px-7 text-sm font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:text-primary"
             >
               <Mail className="h-4 w-4" aria-hidden="true" />
-              Start Your Project
-            </a>
-            <a
-              href="#projects"
-              className="inline-flex h-12 items-center gap-2 rounded-md border border-border bg-card px-7 text-sm font-semibold transition-colors hover:border-primary/50 hover:text-primary active:scale-[0.98]"
-            >
-              Explore Case Studies
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Email Arman
             </a>
           </div>
-        </Reveal>
 
-        <Reveal delay={0.26}>
           <p className="mt-8 font-mono text-xs text-muted-foreground">
-            <span className="text-primary">$</span> arman.arfat24@gmail.com — direct response, zero friction
+            <span className="text-primary">$</span> arman.arfat24@gmail.com — no pressure, clear roadmap
           </p>
-        </Reveal>
-      </div>
+        </div>
+      </Reveal>
     </section>
   );
 }

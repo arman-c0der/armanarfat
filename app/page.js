@@ -1,24 +1,43 @@
-
 import Hero from "./components/portfolio/Hero";
 import About from "./components/portfolio/About";
-import TechStack from "./components/portfolio/TechStack";
 import Projects from "./components/portfolio/Projects";
 import Service from "./components/portfolio/Services";
 import WhyMe from "./components/portfolio/WhyMe";
+import Testimonials from "./components/portfolio/Testimonials";
+import Faq from "./components/portfolio/Faq";
+import TechStack from "./components/portfolio/TechStack";
 import CtaSection from "./components/portfolio/CtaSection";
 import Footer from "./components/portfolio/Footer";
+import SectionTracker from "./components/SectionTracker";
+
 export default function Home() {
   return (
-  <>
-    <Hero />
-    <About />
-    <TechStack />
-    <Projects />
-    <Service />
-    <WhyMe />
-    <CtaSection />
-    <Footer />
-  </>
- 
+    <>
+      <Hero />
+      <Projects />
+      <SectionTracker
+        sectionId="projects"
+        eventName="view_projects"
+        label="Coaching & Learning Showcase"
+      />
+      <Service />
+      <SectionTracker
+        sectionId="services"
+        eventName="view_services"
+        label="How I Help Coaches"
+      />
+      <About />
+      <WhyMe />
+      <Testimonials />
+      <Faq />
+      <SectionTracker
+        sectionId="faq"
+        eventName="view_faq"
+        label="FAQ Section"
+      />
+      <TechStack />
+      <CtaSection />
+      <Footer />
+    </>
   );
 }

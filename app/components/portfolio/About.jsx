@@ -1,111 +1,161 @@
 'use client';
 import React from 'react';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, TrendingUp } from 'lucide-react';
 import Reveal from '../Reveal';
 import CountUp from '../CountUp';
 import SectionHeader from './SectionHeader';
 
 const stats = [
-  { value: 3, suffix: '+', label: 'Years of Experience' },
-  { value: 20, suffix: '+', label: 'Projects Delivered' },
-  { value: 100, suffix: '%', label: 'Mobile & Speed Optimized' },
+  { value: 3, suffix: '+', label: 'Years Building Web Apps' },
+  { value: 20, suffix: '+', label: 'Projects Shipped' },
+  { value: 100, suffix: '%', label: 'Mobile & Speed Focused' },
 ];
 
 const promises = [
-  'Conversion-Driven Design: Crafted to convert visitors into active customers',
-  'Ultra-Fast Performance: Optimized for instant loading & top Google ranking',
-  'Clear & Jargon-Free Updates: Direct communication with zero technical jargon',
+  {
+    title: 'Clear Positioning That Builds Instant Trust',
+    detail: 'Visitors immediately see who you help, the transformation you offer, and why they should work with you.',
+  },
+  {
+    title: 'Frictionless Booking & Enrollment Flows',
+    detail: 'Guide prospects straight from landing on your site to booking a free trial, discovery call, or paid course.',
+  },
+  {
+    title: 'Zero Tech Headaches for You',
+    detail: 'I handle design, development, mobile polish, speed, and integrations — with simple, jargon-free updates.',
+  },
 ];
 
-const techBadges = ['React', 'Next.js', 'Tailwind CSS', 'MongoDB', 'Node.js'];
+const coachingFocus = [
+  '1-on-1 Coaching Sites',
+  'Free Trial Funnels',
+  'Course & LMS Portals',
+  'Stripe Payments',
+  'WhatsApp & Email Sync',
+  'SEO Blog Architecture',
+];
 
 export default function About() {
   return (
-    <section id="about" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
-      <div className="grid items-center gap-14 lg:grid-cols-2">
+    <section id="about" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 sm:px-8 sm:py-28">
+      <div className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        {/* Visual Card */}
         <Reveal className="relative order-2 lg:order-1">
-          <div className="absolute -inset-3 rotate-2 rounded-2xl border border-primary/30" aria-hidden="true" />
-          <div className="relative rounded-2xl border border-border bg-card p-8 sm:p-10">
-            <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground">hello world — I&apos;m</p>
-            <p className="mt-4 font-display text-7xl font-bold tracking-tight sm:text-8xl">
-              AA<span className="text-primary">.</span>
-            </p>
-            <p className="mt-4 font-display text-xl font-semibold">Arman Arfat</p>
-            <p className="mt-1 font-mono text-xs text-muted-foreground">Full-Stack Web Developer & Tech Partner</p>
-            
-            {/* Tech Badges */}
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {techBadges.map((badge) => (
-                <span key={badge} className="rounded-md border border-border bg-secondary/50 px-2 py-0.5 font-mono text-[11px] text-muted-foreground">
-                  {badge}
+          <div
+            className="absolute -inset-2 rounded-3xl border border-primary/20 bg-primary/[0.03]"
+            aria-hidden="true"
+          />
+          <div className="glass-panel relative overflow-hidden rounded-3xl border border-border p-7 sm:p-9">
+            <div className="flex items-center justify-between">
+              <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
+                Your Coaching Growth System
+              </p>
+              <span className="inline-flex items-center gap-1 rounded-full bg-primary/15 px-2.5 py-1 font-mono text-[10px] font-medium text-primary">
+                <TrendingUp className="h-3 w-3" aria-hidden="true" />
+                Conversion Ready
+              </span>
+            </div>
+
+            <div className="mt-6 space-y-3">
+              {[
+                { step: '01', label: 'Attract', desc: 'SEO-ready pages & fast mobile load' },
+                { step: '02', label: 'Build Trust', desc: 'Clear offer, proof, reviews & FAQ' },
+                { step: '03', label: 'Convert', desc: 'Trial booking, WhatsApp & Stripe checkout' },
+              ].map((row, idx) => (
+                <div
+                  key={row.step}
+                  className="flex items-center gap-4 rounded-2xl border border-border/80 bg-background/60 p-4"
+                >
+                  <span
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-mono text-xs font-bold ${
+                      idx === 2
+                        ? 'bg-primary text-primary-foreground'
+                        : 'border border-primary/25 bg-primary/10 text-primary'
+                    }`}
+                  >
+                    {row.step}
+                  </span>
+                  <div>
+                    <p className="font-display text-sm font-semibold text-foreground">{row.label}</p>
+                    <p className="text-xs text-muted-foreground">{row.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-7 flex flex-wrap gap-1.5">
+              {coachingFocus.map((item) => (
+                <span
+                  key={item}
+                  className="rounded-full border border-border bg-secondary/50 px-2.5 py-1 font-mono text-[10px] text-muted-foreground"
+                >
+                  {item}
                 </span>
               ))}
             </div>
 
-            {/* Performance Visual Chart */}
-            <div className="mt-8 flex items-end gap-2" aria-hidden="true">
-              {[40, 65, 50, 80, 65, 98, 88].map((h, i) => (
-                <span
-                  key={i}
-                  className={`w-full rounded-sm ${i === 5 ? 'bg-primary' : 'bg-secondary'}`}
-                  style={{ height: `${h}px` }}
-                />
+            <dl className="mt-7 grid grid-cols-3 gap-4 border-t border-border/80 pt-6">
+              {stats.map((s) => (
+                <div key={s.label}>
+                  <dd className="font-display text-2xl font-bold text-primary sm:text-3xl">
+                    <CountUp value={s.value} suffix={s.suffix} />
+                  </dd>
+                  <dt className="mt-1 text-[11px] leading-snug text-muted-foreground">{s.label}</dt>
+                </div>
               ))}
-            </div>
-            <p className="mt-3 font-mono text-[11px] text-muted-foreground">High performance & optimization metrics</p>
-          </div>
-          <div className="absolute -right-3 -top-5 rounded-full border border-border bg-background px-4 py-2 font-mono text-xs shadow-lg sm:-right-6">
-            <span className="text-primary">●</span> open to freelance projects
+            </dl>
           </div>
         </Reveal>
 
+        {/* Copy */}
         <div className="order-1 lg:order-2">
           <SectionHeader
-            label="About Me"
-            title="Building high-performing web solutions that drive real business growth"
+            label="Why Coaches Choose Me"
+            title="You coach people to transform. Your website should sell that transformation."
           />
-          <Reveal delay={0.1}>
-            <p className="mt-6 leading-relaxed text-muted-foreground">
-              I&apos;m Arman — a Full-Stack Web Developer dedicated to helping business owners build a powerful online presence. Instead of just writing code, I engineer fast, high-converting web applications designed to streamline operations and boost revenue.
+          <Reveal delay={0.08}>
+            <p className="mt-5 leading-relaxed text-muted-foreground">
+              Most coaches rely solely on Instagram DMs, Linktree, or generic templates that fail
+              to explain their true value. Potential clients visit, feel unsure, and click away
+              without ever booking a call.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              From initial design and user experience to database architecture and final launch, I manage every project end-to-end so you can focus entirely on scaling your core business.
+              I&apos;m Arman — a full-stack web developer focused on building custom coaching
+              websites and online learning platforms. Every section, button, and form is designed
+              around one goal: <strong className="font-medium text-foreground">turning curious visitors into confident clients and enrolled students.</strong>
             </p>
           </Reveal>
 
-          <Reveal delay={0.18}>
-            <ul className="mt-6 space-y-3">
+          <Reveal delay={0.14}>
+            <ul className="mt-7 space-y-4">
               {promises.map((p) => (
-                <li key={p} className="flex items-start gap-3 text-sm">
-                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/15">
-                    <Check className="h-3 w-3 text-primary" aria-hidden="true" />
+                <li key={p.title} className="flex items-start gap-3.5">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15">
+                    <Check className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
                   </span>
-                  <span className="text-foreground/90 font-medium">{p}</span>
+                  <div>
+                    <p className="text-sm font-semibold text-foreground">{p.title}</p>
+                    <p className="mt-0.5 text-sm leading-relaxed text-muted-foreground">{p.detail}</p>
+                  </div>
                 </li>
               ))}
             </ul>
           </Reveal>
 
-          <Reveal delay={0.26}>
-            <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-border pt-8">
-              {stats.map((s) => (
-                <div key={s.label}>
-                  <dd className="font-display text-3xl font-bold text-primary sm:text-4xl">
-                    <CountUp value={s.value} suffix={s.suffix} />
-                  </dd>
-                  <dt className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.label}</dt>
-                </div>
-              ))}
-            </dl>
-
-            {/* Direct CTA Button */}
-            <div className="mt-8">
+          <Reveal delay={0.2}>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-all hover:gap-3 hover:underline"
+                className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-all hover:-translate-y-0.5 hover:brightness-105"
               >
-                Let&apos;s discuss your business project
+                Let&apos;s plan your Project
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
+                href="#faq"
+                className="text-sm font-medium text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
+              >
+                Read common questions
               </a>
             </div>
           </Reveal>

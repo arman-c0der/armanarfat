@@ -1,112 +1,182 @@
-"use client"
+"use client";
 
-import { ArrowRight, ArrowUpRight } from "lucide-react"
-import Image from "next/image"
-import { motion } from "framer-motion"
+import { ArrowRight, ArrowUpRight, CalendarCheck2, GraduationCap, Sparkles } from "lucide-react";
+import Image from "next/image";
+import { motion } from "framer-motion";
 
 const container = {
   hidden: {},
   show: {
     transition: {
-      staggerChildren: 0.10,
+      staggerChildren: 0.08,
     },
   },
-}
+};
 
 const item = {
-  hidden: { opacity: 0, y: 20 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
-}
+  hidden: { opacity: 0, y: 18 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+
+const coachTypes = [
+  "Life & Mindset Coaches",
+  "Business & Career Coaches",
+  "Online Academies & Tutors",
+  "Fitness & Wellness Coaches",
+];
 
 export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative w-full bg-black overflow-hidden px-6 py-24 md:py-32"
+      className="relative -mt-20 overflow-hidden bg-background px-5 pb-20 pt-32 sm:px-8 md:pb-28 md:pt-40"
     >
-      {/* Background grid effect (optional) */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f1f1f_1px,transparent_1px),linear-gradient(to_bottom,#1f1f1f_1px,transparent_1px)] bg-[size:40px_40px] opacity-40" />
+      {/* Ambient grid + radial glows */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_75%_65%_at_50%_20%,black_25%,transparent_100%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -top-24 left-1/4 h-[26rem] w-[26rem] -translate-x-1/2 rounded-full bg-primary/14 blur-[120px]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute bottom-0 right-0 h-[22rem] w-[22rem] rounded-full bg-emerald-400/10 blur-[120px]"
+        aria-hidden="true"
+      />
 
-      <div className="relative max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
         {/* Left side */}
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.div
             variants={item}
-            className="inline-flex items-center gap-2 border border-gray-700 rounded-full px-4 py-1.5 text-sm text-gray-300 mb-6"
+            className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-xs font-medium text-primary sm:text-sm"
           >
-            <span className="w-2 h-2 rounded-full bg-lime-400" />
-            Available for new projects
+            <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+            Web Developer for Coaches &amp; Online Academies
           </motion.div>
 
           <motion.h1
             variants={item}
-            className="text-4xl md:text-5xl font-bold text-white leading-tight"
+            className="font-display text-4xl font-bold leading-[1.06] tracking-tight text-foreground sm:text-5xl lg:text-[3.65rem]"
           >
-            Hi, I'm Arman Arfat
+            I build websites that turn coaching visitors into{" "}
+            <span className="text-gradient-primary">booked clients.</span>
           </motion.h1>
-          <motion.h2
-            variants={item}
-            className="text-4xl md:text-5xl font-bold text-lime-400 leading-tight mb-6"
-          >
-            Full-Stack Web Developer
-          </motion.h2>
 
-          <motion.p variants={item} className="text-gray-400 text-lg max-w-md mb-8">
-            I build modern, responsive and high-performance websites and web
-            applications.
+          <motion.p
+            variants={item}
+            className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
+          >
+            Hi, I&apos;m <strong className="font-semibold text-foreground">Arman Arfat</strong>. I help
+            coaches, mentors, and online educators replace scattered DMs and outdated pages with
+            modern websites, trial-booking funnels, and course platforms that convert 24/7.
           </motion.p>
 
-          <motion.div variants={item} className="flex flex-wrap items-center gap-4 mb-6">
+          <motion.div
+            variants={item}
+            className="mt-8 flex flex-wrap items-center gap-3.5"
+          >
             <a
               href="#projects"
-              className="flex items-center gap-2 bg-lime-400 hover:bg-lime-300 text-black font-medium px-6 py-3 rounded-lg transition-colors"
+              className="inline-flex h-12 items-center gap-2 rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground shadow-[0_12px_32px_-10px_oklch(0.87_0.21_128_/_0.65)] transition-all hover:-translate-y-0.5 hover:brightness-105"
             >
-              Explore Case Studies
-              <ArrowRight className="w-4 h-4" />
+              My Case Studies
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
               href="#contact"
-              className="flex items-center gap-2 border border-gray-700 hover:border-gray-500 text-white font-medium px-6 py-3 rounded-lg transition-colors"
+              className="inline-flex h-12 items-center gap-2 rounded-xl border border-border bg-card/80 px-6 text-sm font-semibold text-foreground backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:text-primary"
             >
-              Let's Discuss Your Project
-              <ArrowUpRight className="w-4 h-4" />
+              Book a Free Strategy Call
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </motion.div>
 
-          <motion.p variants={item} className="font-mono text-sm text-gray-500">
-            <span className="text-lime-400">$</span> currently booking freelance
-            projects for this quarter
-          </motion.p>
+          {/* Who I build for */}
+          <motion.div variants={item} className="mt-10 border-t border-border/70 pt-6">
+            <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
+              Built specifically for
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {coachTypes.map((type) => (
+                <span
+                  key={type}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card/70 px-3 py-1 text-xs font-medium text-foreground/85"
+                >
+                  <Sparkles className="h-3 w-3 text-primary" aria-hidden="true" />
+                  {type}
+                </span>
+              ))}
+            </div>
+          </motion.div>
         </motion.div>
 
-        {/* Right side - Image frame */}
-        <div className="relative flex items-center justify-center">
-          {/* Glow behind frame */}
-          <div className="absolute w-72 h-72 md:w-96 md:h-96 bg-lime-400/20 rounded-full blur-3xl" />
+        {/* Right side - Editorial portrait frame */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.96, y: 16 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+          className="relative mx-auto w-full max-w-[360px] lg:ml-auto lg:mr-0"
+        >
+          {/* Glow */}
+          <div
+            className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-primary/25 via-emerald-400/10 to-transparent blur-2xl"
+            aria-hidden="true"
+          />
 
-          {/* Gradient border wrapper */}
-          <div className="relative p-[3px] rounded-3xl bg-gradient-to-br from-lime-400 via-lime-400/40 to-transparent">
-            <div className="relative w-72 h-80 md:w-80 md:h-96 rounded-3xl overflow-hidden bg-[#0d0d0d]">
+          {/* Main portrait card */}
+          <div className="relative overflow-hidden rounded-[2rem] border border-border/90 bg-card p-2 shadow-2xl">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-[#0c0f0c]">
               <Image
                 src="/asset/image/my-image.png"
-                alt="Arman Arfat"
-                className="w-full h-full object-cover"
-                width={400}
-                height={400}
+                alt="Arman Arfat — Web Developer for Coaches"
+                fill
+                priority
+                sizes="(max-width: 768px) 90vw, 360px"
+                className="object-cover object-top"
               />
-              <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-black/80 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/90 via-black/45 to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+                <div>
+                  <p className="font-display text-base font-semibold text-white">Arman Arfat</p>
+                  <p className="font-mono text-[11px] text-primary">Coaching Web Specialist</p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/60 px-3 py-1 font-mono text-[10px] text-white backdrop-blur-md">
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+                  Available
+                </span>
+              </div>
             </div>
           </div>
 
-          {/* Floating badge */}
-          <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 md:left-auto md:right-4 md:translate-x-0 bg-[#0d0d0d] border border-gray-800 rounded-xl px-5 py-3 flex items-center gap-2 shadow-xl">
-            <span className="w-2 h-2 rounded-full bg-lime-400 animate-pulse" />
-            <span className="text-sm text-gray-300 font-mono whitespace-nowrap">
-              Open to work
-            </span>
+          {/* Floating card top-left */}
+          <div className="glass-panel absolute -left-3 top-8 hidden items-center gap-2.5 rounded-2xl border border-border/90 px-3.5 py-2.5 shadow-xl sm:flex lg:-left-10">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/15 text-primary">
+              <CalendarCheck2 className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <p className="text-xs font-semibold text-foreground">Booking Funnels</p>
+              <p className="font-mono text-[10px] text-muted-foreground">Trial &amp; discovery calls</p>
+            </div>
           </div>
-        </div>
+
+          {/* Floating card bottom-right */}
+          <div className="glass-panel absolute -right-3 bottom-16 hidden items-center gap-2.5 rounded-2xl border border-border/90 px-3.5 py-2.5 shadow-xl sm:flex lg:-right-8">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/15 text-primary">
+              <GraduationCap className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <p className="text-xs font-semibold text-foreground">Course Platforms</p>
+              <p className="font-mono text-[10px] text-muted-foreground">Stripe, quizzes &amp; certs</p>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
-  )
+  );
 }
