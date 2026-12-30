@@ -14,11 +14,11 @@ const stats = [
 const promises = [
   {
     title: 'Clear Positioning That Builds Instant Trust',
-    detail: 'Visitors immediately see who you help, the transformation you offer, and why they should work with you.',
+    detail: 'Nearby customers immediately see what you offer, your service area, prices or menus, and why they should choose you.',
   },
   {
-    title: 'Frictionless Booking & Enrollment Flows',
-    detail: 'Guide prospects straight from landing on your site to booking a free trial, discovery call, or paid course.',
+    title: 'Frictionless Calls, Bookings & Orders',
+    detail: 'Guide visitors straight from finding you on Google to calling your shop, booking an appointment, or placing an order.',
   },
   {
     title: 'Zero Tech Headaches for You',
@@ -26,13 +26,13 @@ const promises = [
   },
 ];
 
-const coachingFocus = [
-  '1-on-1 Coaching Sites',
-  'Free Trial Funnels',
-  'Course & LMS Portals',
+const businessFocus = [
+  'Local Business Sites',
+  'Booking & Reservations',
+  'Online Ordering',
   'Stripe Payments',
-  'WhatsApp & Email Sync',
-  'SEO Blog Architecture',
+  'WhatsApp & Google Maps',
+  'Fast Mobile Design',
 ];
 
 export default function About() {
@@ -48,7 +48,7 @@ export default function About() {
           <div className="glass-panel relative overflow-hidden rounded-3xl border border-border p-7 sm:p-9">
             <div className="flex items-center justify-between">
               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
-                Your Coaching Growth System
+                Your Local Growth System
               </p>
               <span className="inline-flex items-center gap-1 rounded-full bg-primary/15 px-2.5 py-1 font-mono text-[10px] font-medium text-primary">
                 <TrendingUp className="h-3 w-3" aria-hidden="true" />
@@ -58,9 +58,9 @@ export default function About() {
 
             <div className="mt-6 space-y-3">
               {[
-                { step: '01', label: 'Attract', desc: 'SEO-ready pages & fast mobile load' },
-                { step: '02', label: 'Build Trust', desc: 'Clear offer, proof, reviews & FAQ' },
-                { step: '03', label: 'Convert', desc: 'Trial booking, WhatsApp & Stripe checkout' },
+                { step: '01', label: 'Attract', desc: 'Fast, mobile-friendly & clean code' },
+                { step: '02', label: 'Build Trust', desc: 'Services, photos, reviews, hours & FAQ' },
+                { step: '03', label: 'Convert', desc: 'Calls, WhatsApp, bookings & online orders' },
               ].map((row, idx) => (
                 <div
                   key={row.step}
@@ -84,7 +84,7 @@ export default function About() {
             </div>
 
             <div className="mt-7 flex flex-wrap gap-1.5">
-              {coachingFocus.map((item) => (
+              {businessFocus.map((item) => (
                 <span
                   key={item}
                   className="rounded-full border border-border bg-secondary/50 px-2.5 py-1 font-mono text-[10px] text-muted-foreground"
@@ -110,19 +110,19 @@ export default function About() {
         {/* Copy */}
         <div className="order-1 lg:order-2">
           <SectionHeader
-            label="Why Coaches Choose Me"
-            title="You coach people to transform. Your website should sell that transformation."
+            label="Why Businesses Choose Me"
+            title="You run a great local business. Your website should bring people through the door."
           />
           <Reveal delay={0.08}>
             <p className="mt-5 leading-relaxed text-muted-foreground">
-              Most coaches rely solely on Instagram DMs, Linktree, or generic templates that fail
-              to explain their true value. Potential clients visit, feel unsure, and click away
-              without ever booking a call.
+              Most local businesses rely solely on word-of-mouth, a Facebook page, or an outdated
+              website that looks broken on mobile. Nearby customers search Google, feel unsure, and
+              end up calling a competitor instead.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              I&apos;m Arman — a full-stack web developer focused on building custom coaching
-              websites and online learning platforms. Every section, button, and form is designed
-              around one goal: <strong className="font-medium text-foreground">turning curious visitors into confident clients and enrolled students.</strong>
+              I&apos;m Arman — a full-stack web developer focused on building modern websites,
+              booking systems, and online ordering platforms for local businesses. Every section,
+              button, and form is built around one goal: <strong className="font-medium text-foreground">turning local visitors into steady phone calls, bookings, and paying customers.</strong>
             </p>
           </Reveal>
 

@@ -6,7 +6,7 @@ import { trackEvent } from '@/lib/analytics';
 
 export default function CtaSection() {
   const whatsappLink = `https://wa.me/8801625230811?text=${encodeURIComponent(
-    "Hi Arman, I'm a coach and I'd love to book a free strategy call for my website."
+    "Hi Arman, I run a local business and I'd love to book a free chat about my website."
   )}`;
 
   return (
@@ -24,16 +24,16 @@ export default function CtaSection() {
         <div className="glass-panel rounded-[2rem] border border-primary/25 px-6 py-14 text-center shadow-2xl sm:px-12 sm:py-20">
           <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 font-mono text-xs font-medium text-primary">
             <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-            Now booking coaching projects
+            Now booking local business projects
           </span>
 
           <h2 className="mt-6 font-display text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
             Ready to turn your website into a{' '}
-            <span className="text-gradient-primary">24/7 client-booking system?</span>
+            <span className="text-gradient-primary">24/7 customer-booking system?</span>
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Tell me about your coaching niche, program, or online academy — even if you&apos;re just
+            Tell me about your local business, shop, clinic, or service — even if you&apos;re just
             getting started. You&apos;ll get a free 20-minute strategy chat, honest recommendations,
             and a reply within 24 hours.
           </p>
@@ -56,7 +56,7 @@ export default function CtaSection() {
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href="mailto:arman.arfat24@gmail.com?subject=Coaching%20Website%20Inquiry"
+              href="mailto:arman.arfat24@gmail.com?subject=Local%20Business%20Website%20Inquiry"
               onClick={() =>
                 trackEvent('email_click', {
                   location: 'cta_section',

@@ -3,12 +3,12 @@ import React from 'react';
 import {
   ArrowRight,
   CalendarCheck2,
-  GraduationCap,
   LayoutDashboard,
   MessageSquare,
   MessageSquareHeart,
   Monitor,
-  SearchCheck,
+  ShoppingBag,
+  Smartphone,
   Sparkles,
   TrendingUp,
 } from 'lucide-react';
@@ -19,51 +19,51 @@ import { trackEvent } from '@/lib/analytics';
 const services = [
   {
     icon: Sparkles,
-    tag: 'Attract & Position',
-    title: 'High-Converting Coaching Websites',
+    tag: 'Attract & Trust',
+    title: 'High-Converting Business Websites',
     description:
-      'Custom websites built around your signature offer — clearly showing who you coach, what results you help them achieve, and why they should book with you.',
-    outcome: 'Turns cold social-media visitors into warm inquiries.',
+      'Custom websites built for your local brand — clearly showing your services, prices or menus, photos, reviews, hours, and why nearby customers should pick you.',
+    outcome: 'Turns local searches into confident inquiries.',
   },
   {
     icon: CalendarCheck2,
     tag: 'Lead Capture',
-    title: 'Trial & Discovery Call Funnels',
+    title: 'Appointment, Table & Quote Booking',
     description:
-      'Guided intake forms, Calendly/Zoom scheduling, timezone-friendly booking, and instant WhatsApp follow-ups so prospects never slip through the cracks.',
-    outcome: 'Fills your calendar automatically without endless DMs.',
+      'Simple booking and request forms, table reservations, instant click-to-call buttons, and WhatsApp chat so customers can reach you without back-and-forth delays.',
+    outcome: 'Fills your calendar and table slots automatically.',
   },
   {
-    icon: GraduationCap,
-    tag: 'Scale Your Income',
-    title: 'Online Course & LMS Platforms',
+    icon: ShoppingBag,
+    tag: 'Boost Local Sales',
+    title: 'Direct Online Ordering & Storefronts',
     description:
-      'Launch structured video courses, quizzes, student dashboards, and automated completion certificates — just like the Learning Platform featured above.',
-    outcome: 'Earn beyond 1-on-1 coaching hours.',
+      'Sell food, groceries, products, or packages directly from your own website — with smooth carts, fast mobile browsing, and zero heavy third-party commissions.',
+    outcome: 'Keep more profit from every local order.',
   },
   {
     icon: LayoutDashboard,
     tag: 'Operations',
-    title: 'Payments, Portals & Automation',
+    title: 'Payments, Receipts & Admin Panels',
     description:
-      'Connect Stripe checkout, student onboarding emails (Resend), class reminders, and easy-to-use admin panels to manage students and programs effortlessly.',
-    outcome: 'Saves hours of manual follow-up every week.',
+      'Connect Stripe checkout, automated email confirmations (Resend), and easy-to-use admin dashboards so you can manage orders, menus, and bookings in minutes.',
+    outcome: 'Saves hours of manual phone calls and paperwork.',
   },
   {
-    icon: SearchCheck,
-    tag: 'Organic Growth',
-    title: 'Speed, Mobile & SEO Structure',
+    icon: Smartphone,
+    tag: 'Performance',
+    title: 'Fast, Mobile-First & Clean Websites',
     description:
-      'Coaches get most clicks from Instagram, YouTube, and Google on mobile. I build ultra-fast, SEO-structured sites with blog hubs that attract organic clients.',
-    outcome: 'Fast loading on every phone + stronger Google visibility.',
+      'Most local customers check businesses right from their phone. I build fast-loading, mobile-responsive websites with clean code, Google Maps embeds, and basic SEO-friendly setup.',
+    outcome: 'Smooth experience on every phone, ready for growth.',
   },
   {
     icon: MessageSquareHeart,
     tag: 'Peace of Mind',
-    title: 'Launch & Ongoing Partner Support',
+    title: 'Launch & Ongoing Business Support',
     description:
-      'After launch, you get direct support for new coaching programs, landing pages, updates, and performance checks whenever your business grows.',
-    outcome: 'A reliable developer in your corner as you scale.',
+      'After launch, you get direct support for seasonal offers, new service pages, menu updates, and performance checks whenever your business grows.',
+    outcome: 'A reliable developer in your corner long-term.',
   },
 ];
 
@@ -72,28 +72,28 @@ const processSteps = [
     icon: MessageSquare,
     pill: 'Start Here',
     title: 'Free Strategy Chat',
-    desc: 'Message me on WhatsApp or share your coaching idea.',
+    desc: 'Message me on WhatsApp or share your business idea.',
     offsetClass: 'lg:mt-0',
   },
   {
     icon: CalendarCheck2,
     pill: 'Planning',
     title: 'Plan & Design',
-    desc: 'We map your pages, offer, and custom visual layout.',
+    desc: 'We map your pages, services, and custom visual layout.',
     offsetClass: 'lg:mt-16',
   },
   {
     icon: Monitor,
     pill: 'Development',
     title: 'Build & Connect',
-    desc: 'I build your site, booking flow, payments, and mobile UI.',
+    desc: 'I build your site, booking/order flow, and mobile UI.',
     offsetClass: 'lg:mt-0',
   },
   {
     icon: TrendingUp,
     pill: 'Launch',
     title: 'Launch & Grow',
-    desc: 'Go live smoothly with support as your coaching scales.',
+    desc: 'Go live smoothly with support as your business grows.',
     offsetClass: 'lg:mt-16',
   },
 ];
@@ -104,16 +104,16 @@ export default function Services() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
-            label="How I Help Coaches"
-            title="Everything your coaching website needs to win clients online"
-            description="You don't need just a pretty page — you need a clear, trustworthy system that explains your coaching, captures leads, and books calls while you focus on your students."
+            label="How I Help Local Businesses"
+            title="Everything your local business website needs to win customers"
+            description="You don't need just a pretty page — you need a clear, trustworthy system that looks great on every phone, answers customer questions, and drives calls and bookings while you run your business."
           />
           <Reveal delay={0.08}>
             <a
               href="#contact"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-all hover:gap-2.5"
             >
-              Discuss your coaching website
+              Discuss your business website
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Reveal>
@@ -175,7 +175,7 @@ export default function Services() {
             </div>
 
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Start your coaching website journey in four clear, stress-free steps.
+              Start your business website journey in four clear, stress-free steps.
             </p>
           </Reveal>
 

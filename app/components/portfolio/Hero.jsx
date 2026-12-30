@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ArrowUpRight, CalendarCheck2, GraduationCap, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarCheck2, Smartphone, Sparkles } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
@@ -22,11 +22,11 @@ const item = {
   },
 };
 
-const coachTypes = [
-  "Life & Mindset Coaches",
-  "Business & Career Coaches",
-  "Online Academies & Tutors",
-  "Fitness & Wellness Coaches",
+const businessTypes = [
+  "Restaurants & Cafes",
+  "Clinics & Dental Practices",
+  "Salons, Spas & Gyms",
+  "Home & Local Services",
 ];
 
 export default function HeroSection() {
@@ -57,15 +57,15 @@ export default function HeroSection() {
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-xs font-medium text-primary sm:text-sm"
           >
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
-            Web Developer for Coaches &amp; Online Academies
+            Web Developer for Local Businesses
           </motion.div>
 
           <motion.h1
             variants={item}
             className="font-display text-4xl font-bold leading-[1.06] tracking-tight text-foreground sm:text-5xl lg:text-[3.65rem]"
           >
-            I build websites that turn coaching visitors into{" "}
-            <span className="text-gradient-primary">booked clients.</span>
+            I build websites that turn local searches into{" "}
+            <span className="text-gradient-primary">paying customers.</span>
           </motion.h1>
 
           <motion.p
@@ -73,8 +73,9 @@ export default function HeroSection() {
             className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
             Hi, I&apos;m <strong className="font-semibold text-foreground">Arman Arfat</strong>. I help
-            coaches, mentors, and online educators replace scattered DMs and outdated pages with
-            modern websites, trial-booking funnels, and course platforms that convert 24/7.
+            local businesses, restaurants, clinics, and service providers replace outdated pages and
+            missed calls with modern websites, online booking systems, and fast mobile experiences
+            that bring in customers 24/7.
           </motion.p>
 
           <motion.div
@@ -103,7 +104,7 @@ export default function HeroSection() {
               Built specifically for
             </p>
             <div className="flex flex-wrap gap-2">
-              {coachTypes.map((type) => (
+              {businessTypes.map((type) => (
                 <span
                   key={type}
                   className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card/70 px-3 py-1 text-xs font-medium text-foreground/85"
@@ -134,7 +135,7 @@ export default function HeroSection() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-[#0c0f0c]">
               <Image
                 src="/asset/image/my-image.png"
-                alt="Arman Arfat — Web Developer for Coaches"
+                alt="Arman Arfat — Web Developer for Local Businesses"
                 fill
                 priority
                 sizes="(max-width: 768px) 90vw, 360px"
@@ -144,7 +145,7 @@ export default function HeroSection() {
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
                 <div>
                   <p className="font-display text-base font-semibold text-white">Arman Arfat</p>
-                  <p className="font-mono text-[11px] text-primary">Coaching Web Specialist</p>
+                  <p className="font-mono text-[11px] text-primary">Local Business Web Specialist</p>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/60 px-3 py-1 font-mono text-[10px] text-white backdrop-blur-md">
                   <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
@@ -160,19 +161,19 @@ export default function HeroSection() {
               <CalendarCheck2 className="h-4 w-4" aria-hidden="true" />
             </div>
             <div>
-              <p className="text-xs font-semibold text-foreground">Booking Funnels</p>
-              <p className="font-mono text-[10px] text-muted-foreground">Trial &amp; discovery calls</p>
+              <p className="text-xs font-semibold text-foreground">Online Booking</p>
+              <p className="font-mono text-[10px] text-muted-foreground">Tables, calls &amp; appointments</p>
             </div>
           </div>
 
           {/* Floating card bottom-right */}
           <div className="glass-panel absolute -right-3 bottom-16 hidden items-center gap-2.5 rounded-2xl border border-border/90 px-3.5 py-2.5 shadow-xl sm:flex lg:-right-8">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/15 text-primary">
-              <GraduationCap className="h-4 w-4" aria-hidden="true" />
+              <Smartphone className="h-4 w-4" aria-hidden="true" />
             </div>
             <div>
-              <p className="text-xs font-semibold text-foreground">Course Platforms</p>
-              <p className="font-mono text-[10px] text-muted-foreground">Stripe, quizzes &amp; certs</p>
+              <p className="text-xs font-semibold text-foreground">Fast &amp; Mobile-First</p>
+              <p className="font-mono text-[10px] text-muted-foreground">Built for every phone</p>
             </div>
           </div>
         </motion.div>

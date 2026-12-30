@@ -8,30 +8,30 @@ import SectionHeader from './SectionHeader';
 const testimonials = [
   {
     name: 'Umar F.',
-    role: 'Founder, Online Academy',
+    role: 'Owner, Local Restaurant',
     initials: 'UF',
-    projectTag: 'Trial Booking Funnel',
-    result: 'Clearer inquiries & easier onboarding',
+    projectTag: 'Table Reservations & Menu',
+    result: 'More direct bookings & less phone tag',
     quote:
-      'Arman made it effortless for families to understand our courses and book a free trial right from their phone. Instead of answering the same questions in DMs all day, parents now submit everything neatly before we even speak.',
+      'Arman made it effortless for guests to browse our menu and reserve a table right from their phone. Instead of answering the same hours and booking questions all evening, everything comes through neatly in one place.',
   },
   {
     name: 'Sarah M.',
-    role: 'Career & Leadership Coach',
+    role: 'Manager, Dental & Wellness Clinic',
     initials: 'SM',
-    projectTag: 'Coaching Website Redesign',
+    projectTag: 'Local Business Redesign',
     result: 'Stronger first impression & faster load',
     quote:
-      'Before working with Arman, my link-in-bio page felt disconnected from the level of coaching I provide. He turned my story, offer, and client process into a calm, modern website that prospects actually trust.',
+      'Before working with Arman, our old site felt slow and hard to navigate on mobile. He turned our services, location details, and appointment flow into a calm, modern website that local patients actually trust.',
   },
   {
     name: 'Daniel K.',
-    role: 'Course Creator & Mentor',
+    role: 'Owner, Fresh Food & Delivery Shop',
     initials: 'DK',
-    projectTag: 'Online Learning Platform',
-    result: 'Stripe checkout + automated certificates',
+    projectTag: 'Direct Online Ordering',
+    result: 'Smooth cart flow + automated receipts',
     quote:
-      'I wanted one clean platform to host lessons, accept payments, run quizzes, and issue certificates without duct-taping five tools together. Arman explained everything plainly and delivered a smooth experience for my students.',
+      'I wanted one clean storefront to take direct orders, send instant email receipts, and update products without paying hefty app commissions. Arman explained everything plainly and delivered a fast, easy-to-use system.',
   },
 ];
 
@@ -42,7 +42,7 @@ export default function Testimonials() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             label="Testimonials"
-            title="What coaches & educators say about working together"
+            title="What local business owners say about working together"
             description="Feedback focused on clarity, trust, smooth booking flows, and stress-free communication."
           />
           <Reveal delay={0.08}>
@@ -52,7 +52,7 @@ export default function Testimonials() {
                   <Star key={i} className="h-3.5 w-3.5 fill-primary" />
                 ))}
               </div>
-              <span>Built for trust &amp; client results</span>
+              <span>Built for trust &amp; local growth</span>
             </div>
           </Reveal>
         </div>

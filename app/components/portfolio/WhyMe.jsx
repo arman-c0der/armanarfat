@@ -5,24 +5,24 @@ import SectionHeader from './SectionHeader';
 
 const reasons = [
   {
-    title: 'Niche-Focused Strategy, Not Generic Templates',
+    title: 'Local-Business Strategy, Not Generic Templates',
     description:
-      'Every section is structured around how coaching clients actually decide — clear outcomes, proof, trust signals, simple programs, and a friction-free call to action.',
+      'Every section is structured around how local customers actually choose — clear services, hours, location, reviews, trust signals, and a friction-free way to call or book.',
   },
   {
-    title: 'Built to Convert Visitors Into Booked Calls',
+    title: 'Built to Drive Calls, Bookings & Orders',
     description:
-      'Clear navigation, persuasive flow, and strategic trial/discovery booking make it effortless for visitors to take the next step instead of leaving your site.',
+      'Clear navigation, mobile-first menus, and instant WhatsApp, reservation, or quote buttons make it effortless for nearby visitors to take action instead of leaving your site.',
   },
   {
-    title: 'Credibility From the Very First Click',
+    title: 'Instant Credibility From the Very First Click',
     description:
-      'Coaches sell trust. A modern, fast, cohesive website elevates your personal brand so potential clients feel confident investing in your program.',
+      'People judge local businesses online before they ever walk in. A modern, fast, cohesive website makes your shop, clinic, or service look established and trustworthy.',
   },
   {
-    title: 'Ready to Scale From 1-on-1 to Courses',
+    title: 'Ready to Grow With Your Business',
     description:
-      'Start with a focused coaching site and booking funnel today, then expand into student dashboards, paid courses, quizzes, and certificates whenever you are ready.',
+      'Start with a focused local business site and contact/booking flow today, then expand into online ordering, Stripe payments, staff admin panels, or extra locations anytime.',
   },
   {
     title: 'Clear, Friendly, Jargon-Free Communication',
@@ -37,8 +37,8 @@ export default function WhyMe() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-28">
         <SectionHeader
           label="Why Work With Me"
-          title="Built around what coaches actually need to grow"
-          description="Whether you're launching your first coaching offer or scaling an established online academy, here's what makes working together smooth."
+          title="Built around what local businesses actually need to grow"
+          description="Whether you're launching your first website or upgrading an outdated one for your restaurant, clinic, shop, or service brand, here's what makes working together smooth."
         />
         <div className="mt-12 divide-y divide-border border-y border-border">
           {reasons.map((r, i) => (

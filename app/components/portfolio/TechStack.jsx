@@ -20,7 +20,7 @@ const tech = [
   { name: 'Next.js', note: 'Fast, SEO-friendly websites', icon: Layers },
   { name: 'React', note: 'Smooth interactive interfaces', icon: Atom },
   { name: 'Tailwind CSS', note: 'Modern, responsive design', icon: Wind },
-  { name: 'MongoDB', note: 'Courses, students & bookings', icon: Database },
+  { name: 'MongoDB', note: 'Orders, reservations & leads', icon: Database },
   { name: 'Stripe', note: 'Secure online payments', icon: CreditCard },
   { name: 'Resend', note: 'Automated booking & receipts', icon: MailCheck },
   { name: 'JavaScript', note: 'Dynamic forms & logic', icon: Braces },
@@ -36,8 +36,8 @@ export default function TechStack() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             label="Tech Stack"
-            title="Modern tools behind every coaching site"
-            description="A reliable stack chosen for fast loading, strong Google SEO, secure payments, and effortless future growth."
+            title="Modern tools behind every business site"
+            description="A reliable stack chosen for fast loading, clean SEO-friendly code, secure payments, and effortless future growth."
           />
           <Reveal delay={0.08}>
             <a

@@ -10,43 +10,43 @@ const faqCategories = ['All', 'Results & Features', 'Process', 'Pricing & Tech']
 const faqs = [
   {
     category: 'Results & Features',
-    q: 'How does a custom website actually help me get more coaching clients?',
-    a: 'Most coaches lose potential clients because their link-in-bio or outdated site does not clearly explain who they help or make booking easy. I build a structured flow — clear value proposition, trust signals, program breakdown, reviews, FAQ, and a friction-free trial or discovery call booking form — so visitors feel confident taking the next step.',
+    q: 'How does a custom website actually help my local business get more customers?',
+    a: 'Most local businesses lose nearby customers because their Facebook page alone or outdated site does not clearly show services, hours, pricing, or an easy way to book. I build a clear flow — fast mobile layout, trust signals, reviews, location info, FAQ, and one-tap call, WhatsApp, or booking buttons — so visitors turn into real inquiries and walk-ins.',
   },
   {
     category: 'Results & Features',
-    q: 'What features can you include in my coaching website?',
-    a: 'Everything you need to run and grow your coaching business online: high-converting landing pages, program/course showcases, 1-on-1 free trial or discovery call booking forms, Calendly/Zoom links, WhatsApp instant chat, Stripe checkout, student dashboards, quizzes, automated completion certificates, email confirmations, and SEO-ready blog pages.',
+    q: 'What features can you include in my local business website?',
+    a: 'Everything you need to attract and serve local customers online: high-converting service pages, interactive menus or price lists, table or appointment booking forms, click-to-call and WhatsApp chat, Google Maps embeds, direct online ordering with Stripe checkout, automated email confirmations, admin dashboards, and basic SEO-friendly setup (clean HTML, page titles & meta tags).',
   },
   {
     category: 'Results & Features',
-    q: 'Can you build a course or online academy platform like your featured projects?',
-    a: 'Yes. Both "Join for Quran Learning" and "Learning Platform" are live examples of what I build for coaches and educators — from 3-day free trial booking funnels for 1-on-1 academies to full course platforms with Stripe payments, quizzes, and certificates.',
+    q: 'Can you build a booking or online ordering system like your featured projects?',
+    a: 'Yes. Both "UK Dining" and "Tiffiny - Food Ordering Platform" are live examples of what I build for local businesses — from instant table reservations and menu explorers to direct online ordering with carts, automated receipts, and easy admin panels.',
   },
   {
     category: 'Process',
-    q: 'How long does it take to design and launch a coaching website?',
-    a: 'A focused coaching website or trial-booking landing site typically takes 2 to 3 weeks from our strategy call to launch. Larger platforms with student accounts, custom dashboards, Stripe checkout, and course modules usually take 4 to 6 weeks depending on scope.',
+    q: 'How long does it take to design and launch a business website?',
+    a: 'A focused local business website with services, contact/booking forms, and mobile polish typically takes 2 to 3 weeks from our strategy chat to launch. Larger platforms with online ordering, customer accounts, Stripe checkout, and custom admin dashboards usually take 4 to 6 weeks depending on scope.',
   },
   {
     category: 'Process',
     q: 'What do I need to prepare before we start?',
-    a: 'You do not need everything figured out. Just share your coaching niche, who you help, your main offers or courses, and any brand colors or photos you already have. If you are missing website copy or structure, I will help you organize every section so it reads clearly and converts.',
+    a: 'You do not need everything figured out. Just share your business type, the areas you serve, your main services or menu, business hours, and any logo or photos you already have. If you are missing website copy or structure, I will help you organize every section so it reads clearly and converts.',
   },
   {
     category: 'Pricing & Tech',
     q: 'I am not technical at all — will I be able to manage my website?',
-    a: 'Absolutely. I handle all the technical setup, hosting, speed optimization, mobile responsiveness, and integrations. After launch, I walk you through how everything works in plain language, and you can also request updates anytime without touching code.',
+    a: 'Absolutely. I handle all the technical setup, hosting, speed optimization, mobile responsiveness, and integrations. After launch, I walk you through how everything works in plain language, and you can also request menu, price, or offer updates anytime without touching code.',
   },
   {
     category: 'Pricing & Tech',
-    q: 'How much does a coaching website cost and how do payments work?',
-    a: 'Pricing depends on what your coaching business needs — a focused personal brand & booking site costs less than a full online course LMS with Stripe and student dashboards. After a free 20-minute strategy call, you receive a clear, fixed quote with milestone-based payments and zero hidden fees.',
+    q: 'How much does a local business website cost and how do payments work?',
+    a: 'Pricing depends on what your business needs — a focused service and booking site costs less than a full online ordering storefront with Stripe and an admin dashboard. After a free 20-minute chat, you receive a clear, fixed quote with milestone-based payments and zero hidden fees.',
   },
   {
     category: 'Process',
     q: 'Do you offer support after my website goes live?',
-    a: 'Yes. Every launch includes post-launch support to make sure forms, bookings, and mobile views run smoothly. Whenever you add a new coaching program, seasonal offer, or landing page, I can help you update and scale your site.',
+    a: 'Yes. Every launch includes post-launch support to make sure forms, bookings, and mobile views run smoothly. Whenever you run a seasonal promotion, update your services, or add a new location, I can help you update and grow your site.',
   },
 ];
 
@@ -60,7 +60,7 @@ export default function Faq() {
       : faqs.filter((item) => item.category === activeCategory);
 
   const whatsappLink = `https://wa.me/8801625230811?text=${encodeURIComponent(
-    "Hi Arman, I have a question about building a website for my coaching business."
+    "Hi Arman, I have a question about building a website for my local business."
   )}`;
 
   return (
@@ -74,10 +74,10 @@ export default function Faq() {
                 Frequently Asked Questions
               </p>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Questions coaches ask before we start
+                Questions business owners ask before we start
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Honest answers on how the website helps you get clients, what&apos;s included,
+                Honest answers on how the website brings you customers, what&apos;s included,
                 timelines, and how we work together.
               </p>
             </Reveal>
@@ -91,7 +91,7 @@ export default function Faq() {
                   Have a different question?
                 </h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                  Send me a quick message about your coaching niche and I&apos;ll reply within 24 hours.
+                  Send me a quick message about your local business and I&apos;ll reply within 24 hours.
                 </p>
                 <a
                   href={whatsappLink}

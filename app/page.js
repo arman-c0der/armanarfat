@@ -18,13 +18,13 @@ export default function Home() {
       <SectionTracker
         sectionId="projects"
         eventName="view_projects"
-        label="Coaching & Learning Showcase"
+        label="Local Business Showcase"
       />
       <Service />
       <SectionTracker
         sectionId="services"
         eventName="view_services"
-        label="How I Help Coaches"
+        label="How I Help Local Businesses"
       />
       <About />
       <WhyMe />

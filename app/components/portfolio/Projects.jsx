@@ -6,67 +6,56 @@ import Reveal from '../Reveal';
 import SectionHeader from './SectionHeader';
 import { trackEvent } from '@/lib/analytics';
 
-const featuredCoachingProjects = [
+const featuredBusinessProjects = [
   {
     rank: '01',
-    badge: 'Featured Coaching Academy',
-    title: 'Join for Quran Learning',
-    subtitle: '1-on-1 Online Coaching & Free Trial Booking Platform',
-    url: 'https://quran-learning-online-264r.vercel.app/',
-    hook: 'Turning international parents and adult learners into booked 3-day free trial students — zero credit card friction.',
+    badge: 'Featured Local Restaurant',
+    title: 'UK Dining',
+    subtitle: 'Restaurant Website & Real-Time Table Reservation System',
+    url: 'https://uk-dining.vercel.app/',
+    hook: 'Turning hungry local searchers into confirmed table bookings — with zero phone-tag friction.',
     challenge:
-      'Parents and adult students looking for online Quran coaching often hesitate to enroll when websites feel cluttered, lack clear course paths, or make scheduling across time zones confusing.',
+      'Local restaurants often lose evening and weekend guests when customers cannot quickly browse the menu on their phone, check hours, or book a table without waiting on a busy phone line.',
     solution:
-      'Built a trust-first coaching academy website serving families in 12+ countries. Features a structured 4-step onboarding flow, course previews (Noorani Qaida, Tajweed, Hifz, Adults), male/female teacher preference, a guided 1-minute WhatsApp free-trial intake form, parent testimonials, and an SEO-ready learning blog.',
+      'Built an all-in-one digital dining website featuring instant table reservations, an interactive menu explorer with mobile-first navigation, Cloudinary food galleries, and a real-time admin portal that lets staff manage bookings effortlessly.',
     highlights: [
-      '3-day free trial intake funnel with WhatsApp & timezone flow',
-      'Clear 1-on-1 course paths for kids, adults, Tajweed & Hifz',
-      'Social proof reviews + blog built to attract organic leads',
+      'Instant online table reservations with real-time admin management',
+      'Interactive, mobile-first menu explorer & high-res food showcase',
+      'Fast Next.js build designed to convert local Google searches',
     ],
-    tags: ['Next.js', 'React', 'Tailwind CSS', 'Lead Funnel', 'Responsive UI', 'SEO Blog'],
-    image: '/project/quran-learning.png',
-    width: 1440,
-    height: 960,
-    alt: 'Screenshot of the Join for Quran Learning online coaching website featuring 1-to-1 live classes and 3-day free trial booking',
+    tags: ['Next.js', 'MongoDB', 'NextAuth', 'Cloudinary', 'Booking System', 'Responsive UI'],
+    image: '/project/ukdining.png',
+    width: 1817,
+    height: 801,
+    alt: 'Screenshot of the UK Dining restaurant website featuring table reservations and an interactive menu',
   },
   {
     rank: '02',
-    badge: 'Featured Course & LMS Platform',
-    title: 'Learning Platform',
-    subtitle: 'Online Course Marketplace, Quizzes & Certificates',
-    url: 'https://learning-platform-delta-cyan.vercel.app/',
-    hook: 'Empowering coaches and educators to sell courses, track student progress, and issue verified certificates automatically.',
+    badge: 'Featured Online Ordering',
+    title: 'Tiffiny - Food Ordering Platform',
+    subtitle: 'Direct Online Ordering Storefront & Admin Dashboard',
+    url: 'https://restaurant-website-nine-gilt.vercel.app/',
+    hook: 'Helping local food businesses turn website visitors into direct paid orders without high commission fees.',
     challenge:
-      'Coaches who want to scale beyond 1-on-1 sessions struggle with piecing together clunky LMS tools that break checkout flows, lack progress tracking, and require manual certificate work.',
+      'Many local eateries depend heavily on third-party delivery apps that eat into profit margins and disconnect them from their own customers.',
     solution:
-      'Engineered an end-to-end learning platform where instructors can publish categorized courses and monetize their expertise seamlessly. Integrated Stripe checkout for frictionless enrollment, NextAuth student accounts, custom quizzes for evaluation, Resend email notifications, and automated completion certificates.',
+      'Engineered a mobile-first direct ordering storefront with fast menu filtering, a smooth cart and checkout flow, automated Resend email order receipts, Cloudinary imagery, and a full admin dashboard to manage menu items and incoming orders.',
     highlights: [
-      'Stripe-powered course checkout & instructor publishing',
-      'Student accounts, structured lessons & quiz evaluations',
-      'Automated email confirmations & completion certificates',
+      'Commission-free direct ordering storefront with smooth cart flow',
+      'Automated Resend email receipts & instant order notifications',
+      'Full admin dashboard to update menus, prices & orders anytime',
     ],
-    tags: ['Next.js', 'Tailwind CSS', 'MongoDB', 'NextAuth', 'Stripe', 'Resend'],
-    image: '/project/learning-platform.png',
-    width: 1877,
-    height: 907,
-    alt: 'Screenshot of the Learning Platform featuring course categories and student onboarding',
+    tags: ['Next.js', 'Tailwind CSS', 'MongoDB', 'Resend', 'Cloudinary', 'Admin Panel'],
+    image: '/project/restaurant.png',
+    width: 1542,
+    height: 900,
+    alt: 'Screenshot of the Tiffiny direct online food ordering website and menu',
   },
 ];
 
 const moreProjects = [
   {
-    category: 'Booking & Platforms',
-    title: 'UK Dining',
-    url: 'https://uk-dining.vercel.app/',
-    hook: 'Transforming restaurant visitors into paying guests with zero booking friction.',
-    solution:
-      'All-in-one digital dining platform with instant table reservations, interactive menu explorer, and a real-time admin portal that automates booking management.',
-    tags: ['Next.js', 'MongoDB', 'NextAuth', 'Cloudinary'],
-    image: '/project/ukdining.png',
-    alt: 'Screenshot of the UK Dining restaurant website with a reservation system',
-  },
-  {
-    category: 'Booking & Platforms',
+    category: 'Booking & Service',
     title: 'Hotel Booking',
     url: 'https://stayswift-omega.vercel.app/',
     hook: 'Eliminating reservation delays with real-time room availability and instant checkout.',
@@ -77,7 +66,7 @@ const moreProjects = [
     alt: 'Screenshot of the Hotel Booking website with a room availability calendar',
   },
   {
-    category: 'Booking & Platforms',
+    category: 'Booking & Service',
     title: 'Event Management',
     url: 'https://eventry-ashen.vercel.app/',
     hook: 'Connecting organizers with attendees through interactive maps and instant registration.',
@@ -88,30 +77,41 @@ const moreProjects = [
     alt: 'Screenshot of the Event Management website with event listings and map',
   },
   {
-    category: 'E-Commerce',
-    title: 'Tiffiny - Food Ordering Platform',
-    url: 'https://restaurant-website-nine-gilt.vercel.app/',
-    hook: 'Turning website browsers into instant paid online orders.',
-    solution:
-      'Mobile-first ordering storefront with instant menu filtering, smooth cart flow, automated Resend email receipts, and a full admin dashboard.',
-    tags: ['Next.js', 'MongoDB', 'Resend', 'Cloudinary'],
-    image: '/project/restaurant.png',
-    alt: 'Screenshot of the Tiffiny online food ordering website and menu',
-  },
-  {
-    category: 'E-Commerce',
+    category: 'E-Commerce & Web',
     title: 'Vegetables E-commerce',
     url: 'https://arman-c0der.github.io/vegetable-ecommerce/',
-    hook: 'Lightning-fast storefront experience built for fresh grocery shoppers.',
+    hook: 'Lightning-fast storefront experience built for fresh local grocery shoppers.',
     solution:
       'Lightweight, responsive storefront with dynamic cart management and instant mobile loading using pure HTML, JavaScript, and Tailwind CSS.',
     tags: ['HTML', 'Tailwind CSS', 'JavaScript'],
     image: '/project/vegetables.png',
     alt: 'Screenshot of the Vegetables E-commerce website with product listing and shopping cart',
   },
+  {
+    category: 'Booking & Service',
+    title: 'Join for Quran Learning',
+    url: 'https://quran-learning-online-264r.vercel.app/',
+    hook: 'Turning visitors into booked 3-day free trial inquiries with zero friction.',
+    solution:
+      'Trust-first service booking website featuring clear program pages, a guided 1-minute WhatsApp intake form, timezone-friendly scheduling, customer reviews, and an SEO-ready blog.',
+    tags: ['Next.js', 'React', 'Tailwind CSS', 'Lead Funnel', 'SEO Blog'],
+    image: '/project/quran-learning.png',
+    alt: 'Screenshot of the Join for Quran Learning website featuring live classes and 3-day free trial booking',
+  },
+  {
+    category: 'E-Commerce & Web',
+    title: 'Learning Platform',
+    url: 'https://learning-platform-delta-cyan.vercel.app/',
+    hook: 'End-to-end platform for selling digital programs, managing accounts, and automating emails.',
+    solution:
+      'Full-stack web platform with Stripe checkout, NextAuth user accounts, categorized listings, Resend email notifications, progress tracking, and automated completion certificates.',
+    tags: ['Next.js', 'MongoDB', 'NextAuth', 'Stripe', 'Resend'],
+    image: '/project/learning-platform.png',
+    alt: 'Screenshot of the Learning Platform featuring course categories and student onboarding',
+  },
 ];
 
-const filters = ['All', 'Booking & Platforms', 'E-Commerce'];
+const filters = ['All', 'Booking & Service', 'E-Commerce & Web'];
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
@@ -129,9 +129,9 @@ export default function Projects() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
-            label="Coaching & Learning Showcase"
-            title="Start here: Live platforms built for coaches & educators"
-            description="These two flagship projects show how I structure trust, free-trial booking, course selling, and student experiences so visitors take action."
+            label="Local Business Showcase"
+            title="Start here: Live websites built for local businesses"
+            description="These two flagship projects show how I turn website visitors into table reservations, direct online orders, and steady local inquiries."
           />
           <Reveal delay={0.08}>
             <a
@@ -146,9 +146,9 @@ export default function Projects() {
           </Reveal>
         </div>
 
-        {/* #1 & #2 Flagship Coaching Spotlight */}
+        {/* #1 & #2 Flagship Local Business Spotlight */}
         <div className="mt-12 space-y-8">
-          {featuredCoachingProjects.map((p, i) => (
+          {featuredBusinessProjects.map((p, i) => (
             <Reveal key={p.title} delay={i * 0.08}>
               <article className="group relative overflow-hidden rounded-3xl border border-primary/25 bg-card transition-all duration-300 hover:border-primary/55 hover:shadow-[0_24px_60px_-28px_oklch(0.87_0.21_128_/_0.35)]">
                 {/* Full-width browser preview — always shows the complete uncropped screenshot */}
@@ -175,7 +175,7 @@ export default function Projects() {
                     onClick={() =>
                       trackEvent('project_click', {
                         project_title: p.title,
-                        project_type: 'featured_coaching',
+                        project_type: 'featured_local_business',
                         location: 'image',
                       })
                     }
@@ -237,7 +237,7 @@ export default function Projects() {
                           onClick={() =>
                             trackEvent('project_click', {
                               project_title: p.title,
-                              project_type: 'featured_coaching',
+                              project_type: 'featured_local_business',
                               location: 'button',
                             })
                           }
@@ -292,7 +292,7 @@ export default function Projects() {
                 Additional Work
               </p>
               <h3 className="mt-1 font-display text-xl font-bold text-foreground sm:text-2xl">
-                More booking systems &amp; web platforms
+                More booking systems, stores &amp; web platforms
               </h3>
             </div>
 

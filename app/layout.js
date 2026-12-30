@@ -23,16 +23,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: "Arman Arfat — Websites for Coaches, Mentors & Online Academies",
+  title: "Arman Arfat — Websites for Local Businesses & Service Brands",
   description:
-    "I design and build high-converting websites, booking funnels, and online learning platforms that help coaches attract ideal clients, fill discovery calls, and sell courses effortlessly.",
+    "I design and build high-converting websites, online booking systems, and fast mobile-friendly storefronts that help local businesses attract nearby customers, get more calls, and grow sales effortlessly.",
 };
 
 export default function RootLayout({ children }) {
   const whatsappNumber = "8801625230811";
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Arman, I'm a coach and I visited your portfolio. I'd love to discuss a website for my coaching business."
+    "Hi Arman, I run a local business and I visited your portfolio. I'd love to discuss a website for my business."
   );
 
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;

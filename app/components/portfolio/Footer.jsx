@@ -6,7 +6,7 @@ import { trackEvent } from '@/lib/analytics';
 
 const nav = [
   { label: 'Home', href: '#home' },
-  { label: 'Coaching Work', href: '#projects' },
+  { label: 'Work', href: '#projects' },
   { label: 'How I Help', href: '#services' },
   { label: 'About', href: '#about' },
   { label: 'Testimonials', href: '#testimonials' },
@@ -16,7 +16,7 @@ const nav = [
 
 const socials = [
   { label: 'GitHub', href: 'https://github.com/arman-c0der', icon: FaGithub },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/arman-c0der/', icon: FaLinkedin },
+  // { label: 'LinkedIn', href: 'https://www.linkedin.com/in/arman-c0der/', icon: FaLinkedin },
   { label: 'Instagram', href: 'https://www.instagram.com/arman.arfat24/', icon: FaInstagram },
   { label: 'Email Arman', href: 'mailto:arman.arfat24@gmail.com', icon: Mail },
 ];
@@ -40,9 +40,9 @@ export default function Footer() {
               </span>
             </a>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Full-stack web developer helping coaches, mentors, and online academies turn visitors
-              into booked clients and enrolled students with modern websites, booking funnels, and
-              learning platforms.
+              Full-stack web developer helping local businesses, restaurants, clinics, and service
+              providers turn nearby searches into phone calls, bookings, and online orders with
+              modern, fast websites.
             </p>
           </div>
 
@@ -98,7 +98,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} Arman Arfat. All rights reserved.</p>
-          <p className="font-mono">Built for coaches with Next.js &amp; Tailwind CSS</p>
+          <p className="font-mono">Built for local businesses with Next.js &amp; Tailwind CSS</p>
         </div>
       </div>
     </footer>

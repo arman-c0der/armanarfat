@@ -21,7 +21,7 @@ export default function WhatsAppFloatingButton({ href }) {
         {/* Tooltip */}
         <span className="pointer-events-none hidden sm:inline-flex items-center gap-1.5 rounded-full border border-border bg-card/95 px-3.5 py-2 text-xs font-medium text-foreground opacity-0 shadow-xl backdrop-blur-md transition-all duration-300 translate-x-2 group-hover:translate-x-0 group-hover:opacity-100">
           <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-          Chat about your coaching site
+          Chat about your business site
         </span>
 
         {/* WhatsApp Icon */}
